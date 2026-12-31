@@ -1,0 +1,420 @@
+
+/* ==============================
+   1. CÀI ĐẶT CHUNG
+============================== */
+
+* {
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    margin: 0;
+    padding: 0;
+    font-family: Arial, sans-serif;
+    background: #fffafa;
+    color: #333;
+}
+
+
+/* ==============================
+   2. HEADER
+============================== */
+
+.header {
+    background: white;
+    padding: 20px 0;
+    box-shadow: 0 2px 10px rgba(0,0,0,0.08);
+}
+
+.header-content {
+    display: flex;
+    align-items: center;
+    gap: 25px;
+}
+
+.header-content img {
+    width: 120px !important;
+    height: 100px;
+    object-fit: contain;
+}
+
+.header-text {
+    text-align: left;
+}
+
+.header-text h1 {
+    color: #dc3545;
+    font-size: 32px;
+    font-weight: bold;
+    margin-bottom: 10px;
+}
+
+.header-text p {
+    color: #666;
+    font-size: 16px;
+    margin-bottom: 0;
+}
+
+
+/* ==============================
+   3. MENU
+============================== */
+
+.navbar {
+    padding: 12px 0;
+}
+
+.navbar-brand {
+    font-size: 22px;
+    font-weight: bold;
+}
+
+.nav-link {
+    font-size: 16px;
+    font-weight: 600;
+    margin-left: 12px;
+    transition: 0.3s;
+}
+
+.nav-link:hover {
+    color: #ffd6dc !important;
+}
+
+.dropdown-menu {
+    border: none;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.15);
+    border-radius: 8px;
+}
+
+.dropdown-item {
+    padding: 10px 15px;
+}
+
+.dropdown-item:hover {
+    background: #fff0f0;
+    color: #dc3545;
+}
+
+
+/* ==============================
+   4. BANNER / CAROUSEL
+============================== */
+
+#banner {
+    margin-bottom: 30px;
+    overflow: hidden;
+}
+
+.carousel-item img {
+    width: 100%;
+    height: 450px;
+    object-fit: cover;
+}
+
+.carousel-caption {
+    background: rgba(0,0,0,0.45);
+    padding: 20px;
+    border-radius: 10px;
+    bottom: 35px;
+}
+
+.carousel-caption h2 {
+    font-size: 32px;
+    font-weight: bold;
+}
+
+.carousel-caption p {
+    font-size: 17px;
+}
+
+.carousel-control-prev,
+.carousel-control-next {
+    width: 8%;
+}
+
+
+/* ==============================
+   5. TIÊU ĐỀ CÁC PHẦN
+============================== */
+
+.section-title {
+    text-align: center;
+    color: #dc3545;
+    font-size: 28px;
+    font-weight: bold;
+    margin-bottom: 30px;
+    text-transform: uppercase;
+}
+
+section p {
+    line-height: 1.8;
+}
+
+
+/* ==============================
+   6. GIỚI THIỆU
+============================== */
+
+#gioithieu {
+    padding-top: 20px;
+    padding-bottom: 20px;
+}
+
+#gioithieu p {
+    font-size: 16px;
+    color: #666;
+}
+
+
+/* ==============================
+   7. SẢN PHẨM / MÓN ĂN
+============================== */
+
+.food-card {
+    height: 100%;
+    border: none;
+    border-radius: 12px;
+    overflow: hidden;
+    background: white;
+    box-shadow: 0 3px 12px rgba(0,0,0,0.10);
+    transition: 0.3s;
+}
+
+.food-card:hover {
+    transform: translateY(-7px);
+    box-shadow: 0 8px 20px rgba(0,0,0,0.16);
+}
+
+.food-card img {
+    width: 100%;
+    height: 230px;
+    object-fit: cover;
+}
+
+.food-card .card-body {
+    padding: 18px;
+}
+
+.food-card .card-title {
+    color: #dc3545;
+    font-size: 20px;
+    font-weight: bold;
+}
+
+.food-card .card-text {
+    color: #666;
+    font-size: 14px;
+    line-height: 1.6;
+}
+
+.food-card .btn {
+    border-radius: 6px;
+    padding: 8px 20px;
+}
+
+.food-card .btn:hover {
+    background: #bb2d3b;
+}
+
+
+/* ==============================
+   8. TIN TỨC
+============================== */
+
+.list-group-item {
+    padding: 20px;
+    border: 1px solid #eee;
+    transition: 0.3s;
+}
+
+.list-group-item:hover {
+    background: #fff0f0;
+    border-color: #dc3545;
+}
+
+.list-group-item h5 {
+    color: #dc3545;
+    font-weight: bold;
+    font-size: 18px;
+}
+
+.list-group-item p {
+    color: #666;
+    font-size: 14px;
+}
+
+
+/* ==============================
+   9. ĐỊA ĐIỂM
+============================== */
+
+.location-box {
+    background: white;
+    padding: 30px 20px;
+    border-radius: 12px;
+    box-shadow: 0 3px 12px rgba(0,0,0,0.10);
+    height: 100%;
+    transition: 0.3s;
+}
+
+.location-box:hover {
+    transform: translateY(-5px);
+    background: #fff0f0;
+}
+
+.location-box h4 {
+    color: #dc3545;
+    font-weight: bold;
+    margin-bottom: 15px;
+}
+
+.location-box p {
+    color: #666;
+    font-size: 15px;
+    margin-bottom: 0;
+}
+
+
+/* ==============================
+   10. FOOTER
+============================== */
+
+.footer {
+    margin-top: 50px;
+    background: #292929;
+    color: white;
+    padding: 40px 0 25px;
+}
+
+.footer h5 {
+    color: #ff829b;
+    font-weight: bold;
+    margin-bottom: 18px;
+}
+
+.footer p {
+    color: #ccc;
+    font-size: 14px;
+    line-height: 1.7;
+}
+
+.footer a {
+    color: #ccc;
+    text-decoration: none;
+    transition: 0.3s;
+}
+
+.footer a:hover {
+    color: #ff829b;
+}
+
+.footer hr {
+    border-color: #777;
+    margin-top: 25px;
+}
+
+
+/* ==============================
+   11. RESPONSIVE
+============================== */
+
+@media (max-width: 768px) {
+
+    .header-content {
+        flex-direction: column;
+        text-align: center;
+        gap: 10px;
+    }
+
+    .header-text {
+        text-align: center;
+    }
+
+    .header-text h1 {
+        font-size: 25px;
+    }
+
+    .header-text p {
+        font-size: 14px;
+    }
+
+    .carousel-item img {
+        height: 280px;
+    }
+
+    .carousel-caption h2 {
+        font-size: 22px;
+    }
+
+    .carousel-caption p {
+        font-size: 13px;
+    }
+
+    .section-title {
+        font-size: 23px;
+    }
+
+    .food-card img {
+        height: 200px;
+    }
+
+    .navbar-nav {
+        padding-top: 10px;
+    }
+
+    .nav-link {
+        margin-left: 0;
+    }
+}
+
+
+@media (max-width: 576px) {
+
+    .header-content img {
+        width: 100px !important;
+        height: 85px;
+    }
+
+    .header-text h1 {
+        font-size: 21px;
+    }
+
+    .carousel-item img {
+        height: 220px;
+    }
+
+    .carousel-caption {
+        padding: 10px;
+        bottom: 15px;
+    }
+
+    .carousel-caption h2 {
+        font-size: 18px;
+    }
+
+    .carousel-caption p {
+        font-size: 11px;
+        margin-bottom: 0;
+    }
+
+    .section-title {
+        font-size: 20px;
+    }
+
+    .food-card img {
+        height: 180px;
+    }
+
+    .food-card .card-title {
+        font-size: 17px;
+    }
+
+    .footer {
+        text-align: center;
+    }
+
+}
